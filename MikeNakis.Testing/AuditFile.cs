@@ -75,7 +75,7 @@ sealed class AuditFile : Sys.IDisposable
 		TextConsumer = new StringBuilderTextConsumer( stringBuilder );
 	}
 
-	void appendSingleDividerLine() => stringBuilder.Append( new string( '-', 80 ) ).Append( '\n' );
+	void appendSingleDividerLine() => stringBuilder.Append( '-', 80 ).Append( '\n' );
 
 	public void Flush()
 	{
