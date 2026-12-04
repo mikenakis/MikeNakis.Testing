@@ -12,6 +12,8 @@ This project contains utility classes to use when writing tests. For example:
   - `TestClass` - a common base class for all test classes.
   - `Audit` - audit-testing functionality
 
+Designation: not claude-first.
+
 -----
 
 Cover image: [TV testscreen by Firstl4rs](https://openclipart.org/detail/98815/tv-testscreen-by-firstl4rs), public domain.
